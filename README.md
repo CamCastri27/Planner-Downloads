@@ -17,8 +17,9 @@ Then go to System Settings > Privacy & Security, scroll down to Security, and cl
 
 ## Updates
 
-Planner checks for a new version each time it opens. On Windows it downloads the update and offers to restart.
-On a Mac it offers a link to the new version, which you drag to Applications in place of the old one. Your planner is kept either way.
+Planner checks for a new version each time it opens, downloads it and offers to restart. If you'd rather wait, the update goes in when you quit.
+If a Mac can't install the update by itself, Planner offers a link instead: download it and drag Planner to Applications in place of the old one.
+On a Mac, versions before 1.0.2 always need that link. Your planner is kept either way.
 
 ## Your data
 
