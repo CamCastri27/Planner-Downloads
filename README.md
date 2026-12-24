@@ -21,13 +21,13 @@ Planner checks for a new version each time it opens, downloads it and offers to 
 If a Mac can't install the update by itself, Planner offers a link instead: download it and drag Planner to Applications in place of the old one.
 On a Mac, versions before 1.0.2 always need that link. Your planner is kept either way.
 
-## Morning briefing
+## Daily Briefing and Jenny
 
-Planner opens on a short briefing of what's late, due and coming up. If you like, a small AI model can write it in its own words: click **Set up** on the Briefing page.
-It's a one-time 1.3 GB download, and it then runs on your own computer, using about 3 GB of memory while it writes. You can remove it on the same page.
+Planner opens on a Daily Briefing: one page with what to start on, your top to-dos, what's coming up and your day. If you like, Jenny, a small AI school assistant, can write its introduction. Click **Set up Jenny** there or in Settings.
+Setup is a one-time 1.3 GB download. Jenny then runs on your own computer, using about 3 GB of memory while writing. You can remove Jenny in Settings.
 
 ## Your data
 
-Everything you enter stays in a file on your own computer, and the AI model runs there too. Planner uses the internet only to check for and download updates from this page, and to download the AI model from Hugging Face if you set it up.
+Everything you enter stays in a file on your own computer, and Jenny runs there too. Planner uses the internet only to check for and download updates from this page, and to download Jenny's AI model from Hugging Face if you set it up.
 
-The AI model is [Qwen3.5 2B](https://huggingface.co/Qwen/Qwen3.5-2B) by Alibaba Cloud, under the Apache 2.0 license.
+Jenny's AI model is [Qwen3.5 2B](https://huggingface.co/Qwen/Qwen3.5-2B) by Alibaba Cloud, under the Apache 2.0 license.
